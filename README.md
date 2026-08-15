@@ -3,6 +3,8 @@
 一个零后端、打开即看的 Minecraft 式体素中国古典院落场景。使用 **Three.js + Vite** 构建，
 所有建筑均由 1×1 单位方块通过 `InstancedMesh` 程序化拼接，无需外部模型文件。
 
+> 在线访问（GitHub Pages）：https://chrisro320.github.io/voxel-chinese-architecture/
+
 ## 场景内容
 
 整体为**中轴对称的院落式布局**，中轴动线为：
